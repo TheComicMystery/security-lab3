@@ -1,0 +1,32 @@
+###
+GET http://localhost:8080/api/v1/items
+Authorization: Basic dXNlcjpwYXNzd29yZA==
+
+###
+GET http://localhost:8080/api/v1/items/2
+Authorization: Basic dXNlcjpwYXNzd29yZA==
+
+###
+DELETE http://localhost:8080/api/v1/items/1
+Authorization: Basic dXNlcjpwYXNzd29yZA==
+
+###
+POST http://localhost:8080/api/v1/items
+Content-Type: application/json
+Authorization: Basic dXNlcjpwYXNzd29yZA==
+
+{
+  "name": "name5",
+  "description": "description5"
+}
+
+###
+PUT http://localhost:8080/api/v1/items
+Content-Type: application/json
+Authorization: Basic dXNlcjpwYXNzd29yZA==
+
+{
+  "id": "2",
+  "name": "name2_updated_again",
+  "description": "description2_updated_again"
+}
